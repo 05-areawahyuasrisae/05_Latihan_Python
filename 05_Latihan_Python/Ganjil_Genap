@@ -1,0 +1,6 @@
+x = int(input("Masukkan bilangan: "))
+
+if x % 2 == 0:
+    print("Bilangan", x, "termasuk bilangan genap")
+else:
+    print("Bilangan", x, "termasuk bilangan ganjil")
