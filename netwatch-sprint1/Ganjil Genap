@@ -1,0 +1,7 @@
+angka = int(input("Masukkan bilangan: "))
+
+if angka % 2 == 0:
+    print("Bilangan tersebut adalah GENAP")
+else:
+    print("Bilangan tersebut adalah GANJIL")
+   
