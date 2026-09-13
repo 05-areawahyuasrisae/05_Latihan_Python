@@ -3,7 +3,3 @@ def bilangan_cacah(angka):
         print(angka, "adalah bilangan cacah")
     else:
         print(angka, "bukan bilangan cacah")
-
-
-angka = int(input("Masukkan angka: "))
-bilangan_cacah(angka)
